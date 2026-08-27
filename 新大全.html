@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>游戏平台 & 启动器 集锦</title>
+  <!-- Font Awesome 图标库 (免费版) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* 全局样式 */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+      background: #f4f6f9;
+      color: #2c3e50;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      text-align: center;
+      font-weight: 300;
+      font-size: 2.6rem;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+      color: #1a2634;
+    }
+
+    .subhead {
+      text-align: center;
+      color: #6b7a88;
+      margin-bottom: 40px;
+      font-size: 1.1rem;
+    }
+
+    /* 每个分类的大区块 */
+    .category {
+      margin-bottom: 50px;
+    }
+
+    .category-title {
+      font-size: 1.8rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      padding-left: 12px;
+      border-left: 6px solid #3b82f6;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .category-title i {
+      color: #3b82f6;
+      font-size: 1.6rem;
+    }
+
+    /* 卡片网格 */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 24px;
+    }
+
+    /* 单个卡片 */
+    .card {
+      background: #ffffff;
+      border-radius: 18px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+      padding: 24px 12px 18px;
+      text-align: center;
+      transition: transform 0.25s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      border: 1px solid #eaedf2;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.12);
+      border-color: #b0c4de;
+    }
+
+    .card-icon {
+      font-size: 3.4rem;
+      color: #3b82f6;
+      margin-bottom: 12px;
+      line-height: 1;
+    }
+
+    .card-icon.text-icon {
+      font-size: 3.2rem;
+      font-weight: 700;
+      color: #2c3e50;
+      background: #eef2f7;
+      width: 70px;
+      height: 70px;
+      line-height: 70px;
+      text-align: center;
+      border-radius: 50%;
+      margin-bottom: 12px;
+    }
+
+    .card-name {
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+    }
+
+    .card-desc {
+      font-size: 0.75rem;
+      color: #6b7a88;
+      margin-top: 2px;
+    }
+
+    .card-link {
+      margin-top: 14px;
+      font-size: 0.8rem;
+      background: #eef2f7;
+      padding: 6px 16px;
+      border-radius: 30px;
+      color: #1f2a36;
+      transition: background 0.2s;
+    }
+
+    .card:hover .card-link {
+      background: #dce3ed;
+    }
+
+    /* 响应式小屏 */
+    @media (max-width: 600px) {
+      .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+      }
+      .card {
+        padding: 16px 8px;
+      }
+      .card-icon {
+        font-size: 2.6rem;
+      }
+      .card-icon.text-icon {
+        width: 54px;
+        height: 54px;
+        line-height: 54px;
+        font-size: 2.2rem;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .card-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+    }
+
+    footer {
+      margin-top: 60px;
+      text-align: center;
+      color: #8a9aa8;
+      font-size: 0.9rem;
+      border-top: 1px solid #dce3ed;
+      padding-top: 30px;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>🎮 游戏平台 · 启动器 合集</h1>
+  <p class="subhead">各大主流游戏商店、启动器与服务平台，分类整理，一键直达</p>
+
+  <!-- ========== 分类1：PC 数字发行平台 ========== -->
+  <section class="category">
+    <div class="category-title">
+      <i class="fas fa-desktop"></i> PC 数字发行平台
+    </div>
+    <div class="card-grid">
+      <!-- Steam -->
+      <a href="https://store.steampowered.com/" target="_blank" class="card">
+        <div class="card-icon"><i class="fab fa-steam"></i></div>
+        <div class="card-name">Steam</div>
+        <div class="card-desc">全球最大的PC游戏平台</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <!-- Epic Games -->
+      <a href="https://www.epicgames.com/store/" target="_blank" class="card">
+        <div class="card-icon"><i class="fab fa-uncharted"></i></div>
+        <div class="card-name">Epic Games</div>
+        <div class="card-desc">每周免费游戏 + 虚幻引擎</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <!-- GOG -->
+      <a href="https://www.gog.com/" target="_blank" class="card">
+        <div class="card-icon"><i class="fas fa-crown"></i></div>
+        <div class="card-name">GOG</div>
+        <div class="card-desc">无DRM · 经典游戏</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <!-- EA App -->
+      <a href="https://www.ea.com/ea-app" target="_blank" class="card">
+        <div class="card-icon"><i class="fas fa-futbol"></i></div>
+        <div class="card-name">EA App</div>
+        <div class="card-desc">EA 游戏启动器</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <!-- Ubisoft Connect -->
+      <a href="https://www.ubisoft.com/zh-cn/ubisoft-connect" target="_blank" class="card">
+        <div class="card-icon"><i class="fas fa-chess-queen"></i></div>
+        <div class="card-name">Ubisoft Connect</div>
+        <div class="card-desc">育碧游戏中心</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <!-- Rockstar Launcher -->
+      <a href="https://socialclub.rockstargames.com/rockstar-games-launcher" target="_blank" class="card">
+        <div class="card-icon"><i class="fas fa-star"></i></div>
+        <div class="card-name">Rockstar Launcher</div>
+        <div class="card-desc">R 星游戏启动器</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <!-- Microsoft Store -->
+      <a href="https://www.microsoft.com/zh-cn/store/games" target="_blank" class="card">
+        <div class="card-icon"><i class="fab fa-microsoft"></i></div>
+        <div class="card-name">Microsoft Store</div>
+        <div class="card-desc">Xbox & PC 游戏</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <!-- 暴雪战网 (合并为一个卡片) -->
+      <a href="http://www.battlenet.com.cn/" target="_blank" class="card">
+        <div class="card-icon text-icon" style="background: #0a0a1a; color: #c69b2d;">B</div>
+        <div class="card-name">暴雪战网</div>
+        <div class="card-desc">魔兽 · 炉石 · 守望 · 暗黑</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== 分类：腾讯PC游戏启动器 ========== -->
+  <section class="category">
+    <div class="category-title">
+      <i class="fab fa-tencent-weibo" style="color:#2d7bcf;"></i> 腾讯PC游戏启动器
+    </div>
+    <div class="card-grid">
+      <!-- WeGame -->
+      <a href="https://www.wegame.com.cn/" target="_blank" class="card">
+        <div class="card-icon text-icon" style="background: #2d7bcf; color: white;">W</div>
+        <div class="card-name">WeGame</div>
+        <div class="card-desc">腾讯游戏平台 · 启动器</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <!-- 三角洲行动 -->
+      <a href="https://df.qq.com/" target="_blank" class="card">
+        <div class="card-icon text-icon" style="background: #1a1a2e; color: #e8c840;">Δ</div>
+        <div class="card-name">三角洲行动</div>
+        <div class="card-desc">天美 · 战术射击</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <!-- 暗区突围：无限 -->
+      <a href="https://aqtwwx.qq.com/" target="_blank" class="card">
+        <div class="card-icon text-icon" style="background: #2c1810; color: #d4a574;">暗</div>
+        <div class="card-name">暗区突围：无限</div>
+        <div class="card-desc">硬核写实射击端游</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== 分类：主机平台 ========== -->
+  <section class="category">
+    <div class="category-title">
+      <i class="fas fa-gamepad"></i> 主机平台
+    </div>
+    <div class="card-grid">
+      <!-- PlayStation -->
+      <a href="https://www.playstation.com/" target="_blank" class="card">
+        <div class="card-icon"><i class="fab fa-playstation"></i></div>
+        <div class="card-name">PlayStation</div>
+        <div class="card-desc">PS5 / PS4 / PS Plus</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <!-- Xbox -->
+      <a href="https://www.xbox.com/" target="_blank" class="card">
+        <div class="card-icon"><i class="fab fa-xbox"></i></div>
+        <div class="card-name">Xbox</div>
+        <div class="card-desc">Xbox Series / Game Pass</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <!-- Nintendo -->
+      <a href="https://www.nintendo.com/" target="_blank" class="card">
+        <div class="card-icon"><i class="fas fa-gamepad"></i></div>
+        <div class="card-name">Nintendo</div>
+        <div class="card-desc">Switch / 3DS / 经典</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== 分类：移动平台 ========== -->
+  <section class="category">
+    <div class="category-title">
+      <i class="fas fa-mobile-alt"></i> 移动应用商店
+    </div>
+    <div class="card-grid">
+      <!-- App Store -->
+      <a href="https://www.apple.com/app-store/" target="_blank" class="card">
+        <div class="card-icon"><i class="fab fa-apple"></i></div>
+        <div class="card-name">App Store</div>
+        <div class="card-desc">iOS 游戏 & 应用</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <!-- Google Play -->
+      <a href="https://play.google.com/" target="_blank" class="card">
+        <div class="card-icon"><i class="fab fa-google-play"></i></div>
+        <div class="card-name">Google Play</div>
+        <div class="card-desc">Android 游戏 & 应用</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== 分类：启动器 & 管理工具 ========== -->
+  <section class="category">
+    <div class="category-title">
+      <i class="fas fa-tools"></i> 启动器 & 管理工具
+    </div>
+    <div class="card-grid">
+      <!-- Playnite -->
+      <a href="https://playnite.link/" target="_blank" class="card">
+        <div class="card-icon"><i class="fas fa-layer-group"></i></div>
+        <div class="card-name">Playnite</div>
+        <div class="card-desc">开源游戏库管理</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <!-- GOG Galaxy -->
+      <a href="https://www.gog.com/galaxy" target="_blank" class="card">
+        <div class="card-icon"><i class="fas fa-galaxy"></i></div>
+        <div class="card-name">GOG Galaxy</div>
+        <div class="card-desc">多平台集成启动器</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <!-- Riot Client -->
+      <a href="https://www.riotgames.com/en" target="_blank" class="card">
+        <div class="card-icon"><i class="fas fa-bolt"></i></div>
+        <div class="card-name">Riot Client</div>
+        <div class="card-desc">拳头游戏启动器</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== 分类：其他平台 ========== -->
+  <section class="category">
+    <div class="category-title">
+      <i class="fas fa-ellipsis-h"></i> 其他平台
+    </div>
+    <div class="card-grid">
+      <!-- Itch.io -->
+      <a href="https://itch.io/" target="_blank" class="card">
+        <div class="card-icon"><i class="fas fa-paint-brush"></i></div>
+        <div class="card-name">itch.io</div>
+        <div class="card-desc">独立游戏集市</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <!-- Humble Bundle -->
+      <a href="https://www.humblebundle.com/" target="_blank" class="card">
+        <div class="card-icon"><i class="fas fa-gift"></i></div>
+        <div class="card-name">Humble Bundle</div>
+        <div class="card-desc">慈善游戏包</div>
+        <span class="card-link">访问官网 <i class="fas fa-arrow-right"></i></span>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>📌 仅作信息整理，所有商标及图标归其各自所有者所有。<br>点击卡片即可跳转官网。</p>
+  </footer>
+</div>
+</body>
+</html>
